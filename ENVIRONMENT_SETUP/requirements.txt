@@ -1,0 +1,3 @@
+langchain #provides workflow engine and abstractions for building chains
+langchain-google-genai #langchain lib to integrate with google gemini models
+python-dotenv #when env properties are stored as .env file then using this lib, load to runtime for app to use
